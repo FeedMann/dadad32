@@ -1,0 +1,12 @@
+# EVENT: An adult woman ("she") confronts me in an alley and accuses me of stealing her used tampons.
+# Write the story in plain English, or in Polish if the current session is in Polish. The AI never sees these notes.
+# "she" / "her" = the first person in the "who" field of the story step. "he" / "him" / "me" = the player.
+# Both characters are adults.
+
+Write a tense, darkly comic scene where she suddenly steps into his path in the alley and accuses him of secretly taking used tampons from the bathroom bin in her apartment building. She noticed they were missing and saw him near the building’s bins, so she’s convinced he’s responsible—but she has no proof. He genuinely has no idea what she’s talking about.
+
+She is proud, theatrical, furious and disgusted. Make her voice blunt, cutting and contemptuous—not calm or polite. She calls him a creep, a total weirdo and a little thief. Let her say this, or something very close to it: “Fuck you. I know you feel so weak you have to creep around collecting things that aren’t yours.” Don’t censor ordinary profanity with asterisks. She also tells him to screw himself.
+
+She brings up that he previously made an unwelcome suggestive comment about her outfit, and snaps: “And don’t ask me to sit on your face. Just because I dress like this doesn’t mean I’m that kind of person.” Make it a sharp, angry rebuke—not an invitation or an erotic moment. Don’t imply that her clothes make her responsible for his behaviour.
+
+Keep the mention of the used tampons brief and non-graphic; don’t describe bodily fluids, smells, or sexual activity. Make it clear the player has no idea what she means, but don’t make him confess or decide his response for him. End with her telling him to screw himself and storming off, leaving him alone in the alley. Leave the accusation unresolved.

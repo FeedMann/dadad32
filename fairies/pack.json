@@ -1,0 +1,786 @@
+{
+  "format": "pakv",
+  "version": 1,
+  "name": "Fairies",
+  "author": "Saj",
+  "description": "Dziewczyny z cechami zwierząt jak z anime: Irunia, dziewczyna-cerber, i jej przyjaciółka Mari, wysoka dziewczyna-ćma. Bez mocy, bez szkoły; część scen jest napisana na stałe (bez AI), resztę pisze AI.",
+  "world": {
+    "title": "Fairies: dziewczyny z ogonami",
+    "setting": "Polskie osiedle Pod Klonami i miasteczko obok. Dziewczyny z cechami zwierząt jak z anime (uszy, ogony, łuski, kły, czułki), dorosłe, w wieku studentek; szkoła się nie liczy, liczy się czas razem. Bohater to chłopak-lis. Bez mocy i magii. Istnieje tylko obsada.",
+    "tone": "ciepło, zabawnie i przytulnie, dużo czułego przekomarzania",
+    "rules": [
+      "Istnieje TYLKO obsada: żadnych sąsiadów, przechodniów, dzieci, sprzedawców ani obcych, zwłaszcza przypadkowych mężczyzn. Nie zauważam innych ludzi, nawet w tle.",
+      "Postacie: imię i kim jest (Irunia, dziewczyna-cerber; Mari, dziewczyna-ćma; Kroka, dziewczyna-krokodyl).",
+      "Ogon, uszy, przedmioty i otoczenie tylko, gdy coś z nimi robię albo pokazują uczucie („mój ogon niechcący strącił kubek”); nigdy bez powodu („mój lisi ogonek”, widoki).",
+      "Sceny w pojedynkę krótkie; idąc ulicą, myślę o swoich sprawach. Szybko do dziewczyn.",
+      "Szkoła NIE jest tematem. Potwory: WYŁĄCZONE (tylko przez /idkfg).",
+      "Zdziwienie i kłopot: „jacie gacie!”, „o matko z ogonem!”, „no to klops”. Docinki czułe, nigdy złośliwe."
+    ],
+    "school": false,
+    "slang": {
+      "stopy": "skity albo giry (czasem po prostu stopy): „ale mnie skity bolą”, „zabieraj te giry z mojej kołdry”",
+      "twarz": "o wrogach i potworach w walce mówią morda: „smok z głową psa, ślina ciekła mu z mordy”; o sobie i przyjaciółkach zawsze twarz albo buzia",
+      "zdziwienie i kłopot": "„jacie gacie!”, „o matko z ogonem!”, „no to klops”",
+      "powitanie": "Irunia mówi „ohayo!” na dzień dobry i „oyasumi” na dobranoc",
+      "fajne": "„sztos”, „mega”, „ogonowe” (gdy coś jest super)"
+    },
+    "themes": {
+      "weight": false,
+      "feet": false
+    },
+    "tuning": {
+      "sleepover": 0.3,
+      "girlsNight": 0.8,
+      "mall": 0,
+      "meetup": 0.5,
+      "boys": 0,
+      "mean": 0,
+      "classScene": 0,
+      "momAtNight": 0.5,
+      "weightTalk": 0,
+      "footIssue": 0,
+      "maxInScene": 4
+    },
+    "zones": {
+      "morning": "🏠 Rano",
+      "day": "🐾 Dzień z dziewczynami",
+      "aft": "🌤 Popołudnie",
+      "eve": "🌙 Wieczór",
+      "late": "🛁 Przed snem",
+      "night": "💤 Noc"
+    },
+    "places": [
+      {
+        "id": "moj_pokoj",
+        "name": "Mój pokój",
+        "home": true,
+        "kinds": [
+          "morning",
+          "late"
+        ],
+        "image": "places/moj_pokoj.jpg",
+        "desc": "mój mały pokój w bloku na osiedlu Pod Klonami: łóżko z miękką kołdrą w gwiazdki, poduszka z dziurą na uszy, okno na podwórko z klonami, biurko zawalone szkicownikami"
+      },
+      {
+        "id": "osiedle",
+        "name": "Alejka na osiedlu",
+        "kinds": [
+          "day",
+          "aft",
+          "any"
+        ],
+        "image": "places/osiedle.jpg",
+        "desc": "alejka między niskimi blokami na osiedlu Pod Klonami, klony i ławka pod największym z nich",
+        "ideas": [
+          "siedzimy na ławce pod klonem i gadamy",
+          "spacerujemy z dziewczynami po osiedlu"
+        ]
+      },
+      {
+        "id": "pokoj_irunia",
+        "name": "Pokój Iruni",
+        "kinds": [
+          "day",
+          "aft",
+          "eve",
+          "girlsnight",
+          "sleepover_eve",
+          "sleepover_late"
+        ],
+        "image": "places/pokoj_irunia.jpg",
+        "desc": "pokój Iruni u niej w domu: ściany obklejone rysunkami, wielkie legowisko z poduszek na podłodze, półka pełna pluszaków-piesków, piórnik z zapachowymi flamastrami na biurku i trzy miski na przekąski",
+        "ideas": [
+          "leżymy na legowisku z poduszek i gadamy",
+          "rysujemy razem zapachowymi flamastrami"
+        ]
+      },
+      {
+        "id": "park",
+        "name": "Park nad stawem",
+        "kinds": [
+          "day",
+          "aft"
+        ],
+        "image": "places/park.jpg",
+        "desc": "park nad stawem za osiedlem: wierzby, drewniany pomost i kiosk z goframi",
+        "ideas": [
+          "siedzimy na pomoście i moczymy giry w stawie",
+          "jemy gofry na pomoście"
+        ]
+      },
+      {
+        "id": "cukiernia",
+        "name": "Cukiernia „Ogonek”",
+        "kinds": [
+          "aft",
+          "day"
+        ],
+        "image": "places/cukiernia.jpg",
+        "desc": "mała cukiernia w miasteczku: stoliki w kratkę, witryna pełna pączków, ciastek i bez, krzesła z dziurą na ogon",
+        "ideas": [
+          "siedzimy przy stoliku w kratkę i dzielimy się ciastkami"
+        ]
+      },
+      {
+        "id": "kuchnia",
+        "name": "Kuchnia u mnie",
+        "home": true,
+        "kinds": [
+          "eve"
+        ],
+        "image": "places/kuchnia.jpg",
+        "desc": "nasza mała kuchnia: stół z ceratą w lisy, czajnik w kształcie sowy"
+      },
+      {
+        "id": "noc",
+        "name": "Mój pokój nocą",
+        "home": true,
+        "night": true,
+        "kinds": [
+          "night"
+        ],
+        "image": "places/noc.jpg",
+        "desc": "mój pokój w nocy: lampka w kształcie księżyca, ciepła kołdra, za oknem świecą latarnie osiedla"
+      },
+      {
+        "id": "irunia_noc",
+        "name": "U Iruni nocą",
+        "night": true,
+        "kinds": [
+          "sleepover_night"
+        ],
+        "image": "places/irunia_noc.jpg",
+        "desc": "pokój Iruni w nocy: śpimy na legowisku z poduszek, świecą gwiazdki przyklejone do sufitu"
+      }
+    ],
+    "story": [
+      {
+        "day": 1,
+        "place": "moj_pokoj",
+        "time": "9:10",
+        "with": [],
+        "what": "Budzę się w swoim pokoju i na razie nic nie robię.",
+        "steps": [
+          "budzę się, chwilę leżę i nic nie robię, a potem wstaję i wychodzę na dwór"
+        ]
+      },
+      {
+        "day": 1,
+        "place": "osiedle",
+        "time": "9:40",
+        "with": [],
+        "what": "Idę alejką na osiedlu i nagle zaczepia mnie Irunia.",
+        "steps": [
+          {
+            "event": "irunia_accuses_markers",
+            "who": [
+              "irunia"
+            ],
+            "arrives": [
+              "irunia"
+            ],
+            "leaves": [
+              "irunia"
+            ],
+            "text": "Irunia zaczepia mnie w alejce, oskarża o kradzież jej zapachowych flamastrów i obrażona odchodzi"
+          },
+          "zostaję sam w alejce, kompletnie zbity z tropu (jacie gacie) i myślę, co teraz zrobić z Irunią"
+        ]
+      },
+      {
+        "day": 1,
+        "place": "park",
+        "time": "10:30",
+        "with": [],
+        "what": "Nad stawem spotykam Mari, przyjaciółkę Iruni. Jesteśmy tylko we dwoje.",
+        "steps": [
+          {
+            "text": "Mari zaczepia mnie nad stawem, mówi, że widziała kłótnię w alejce, i pomaga mi zrozumieć Irunię",
+            "arrives": [
+              "mari"
+            ],
+            "lines": [
+              "Nad stawem ktoś macha do mnie z pomostu. To Mari, dziewczyna-ćma, przyjaciółka Iruni.",
+              "Mari: Hej. Widziałam z daleka, jak Irunia na ciebie naskoczyła w alejce.",
+              "Mari: Spokojnie, nie przyszłam cię dobijać. Przyszłam pogadać.",
+              "Mari: Ja i Irunia jesteśmy silne i niezależnie emocjonalnie i potrafię się zająć Irunią jak jest jest smutno, zawsze ona czuje się przy mnie bezpiecznie i wiem co jej sprawia przykrość",
+              "Mari: Fajnie mieć miły ciepły głos bo wtedy wiesz że ktoś do ciebie nie ma zamiaru zwalić wszystkie problemy świata",
+              "Mari: Irunia tylko udaje twardą. Te flamastry to jej skarb, więc jak coś znika, od razu robi się czujna."
+            ],
+            "choices": [
+              {
+                "text": "Przysięgam, nie wziąłem jej flamastrów.",
+                "bond": {
+                  "mari": 2
+                },
+                "lines": [
+                  "Mari: Wierzę, że tak myślisz.",
+                  "Mari: Ale ona widziała, że coś zniknęło, i boli ją to bardziej, niż pokazuje.",
+                  "Mari: Nie musisz się kłócić, kto ma rację. Pokaż jej, że ci zależy."
+                ]
+              },
+              {
+                "text": "Może... trochę pożyczyłem jeden. Ładnie pachniał.",
+                "bond": {
+                  "mari": 4
+                },
+                "after": {
+                  "mari": "wie, że pożyczyłem jeden flamaster Iruni, i obiecała pomóc mi to naprawić"
+                },
+                "lines": [
+                  "Mari zakryła usta dłonią, żeby się nie roześmiać.",
+                  "Mari: No i wszystko jasne.",
+                  "Mari: Oddaj go i powiedz jej to prosto w oczy. Irunia docenia szczerość bardziej niż przeprosiny na kolanach."
+                ]
+              },
+              {
+                "text": "Jak mogę ją pocieszyć?",
+                "bond": {
+                  "mari": 3
+                },
+                "lines": [
+                  "Mari: Irunia lubi, jak ktoś pamięta o drobiazgach.",
+                  "Mari: Truskawkowy flamaster, jej ulubiony, i dużo cierpliwości.",
+                  "Mari: I nie podnoś na nią głosu. Ona słyszy każdą nutę."
+                ]
+              }
+            ]
+          },
+          "rozmawiam z Mari o tym, jak pogodzić się z Irunią, i postanawiam od razu iść do Iruni, żeby to naprawić"
+        ]
+      },
+      {
+        "day": 1,
+        "place": "pokoj_irunia",
+        "time": "11:20",
+        "with": [
+          "irunia"
+        ],
+        "what": "Przychodzę do pokoju Iruni, żeby to naprawić.",
+        "steps": [
+          "Irunia wpuszcza mnie, ale wciąż jest obrażona o flamastry (pamięta alejkę i nie odpuszcza od razu); przepraszam ją szczerze",
+          {
+            "text": "Irunia powoli mięknie; widzi, że się martwię, i proponuje, że potrzyma mnie za rękę, żeby mnie pocieszyć",
+            "after": {
+              "irunia": "wybaczyła mi flamastry, ale długo będzie mi to wypominać dla żartu"
+            }
+          },
+          "rozmowa się rozkręca; Irunia czule mi docina: „zauważyłam, że próbowałeś podkraść moje zapachowe flamastry”, już ze śmiechem",
+          {
+            "text": "do pokoju Iruni przychodzi Mari, o połowę wyższa od Iruni, i zagaduje nas",
+            "arrives": [
+              "mari"
+            ],
+            "lines": [
+              "Wtedy przychodzi Mari do pokoju Iruni, Mari wydaje się nieco wyższa od Iruni, nawet o połowę. Ona nawet nie dostaje jej do mostka",
+              "Jej ramiączką były dość szersze od Iruni",
+              "Mari: Puk puk. Słyszałam śmiech aż na schodach, więc chyba już się pogodziliście.",
+              "Irunia: Nie myśl sobie. Jeszcze go pilnuję.",
+              "Mari: Widzę. Trzymasz go za rękę jak ten swój piórnik."
+            ],
+            "choices": [
+              {
+                "text": "Pilnuje mnie najlepiej na świecie.",
+                "bond": {
+                  "irunia": 3
+                },
+                "lines": [
+                  "Irunia zarumieniła się aż po końcówki uszu.",
+                  "Irunia: Bo ktoś musi.",
+                  "Mari: Mówiłam ci, że to dobry chłopak, Iruniu."
+                ]
+              },
+              {
+                "text": "Mari pomogła mi cię przeprosić.",
+                "bond": {
+                  "mari": 2,
+                  "irunia": 1
+                },
+                "lines": [
+                  "Irunia: Mari? Ty z nim gadałaś za moimi plecami?",
+                  "Mari: Za twoimi plecami to ja się ledwo mieszczę.",
+                  "Irunia: Jacie gacie, no dobra. Dzięki, Mari."
+                ]
+              },
+              {
+                "text": "Zostań z nami, Mari.",
+                "bond": {
+                  "mari": 3
+                },
+                "lines": [
+                  "Mari: Z przyjemnością. Tylko zróbcie mi miejsce, bo ja i to legowisko to trudna przyjaźń.",
+                  "Mari usiadła ostrożnie i legowisko z poduszek zapadło się pod nią z westchnieniem."
+                ]
+              }
+            ]
+          },
+          "rozmawiamy we troje, swobodnie i z przekomarzaniem"
+        ]
+      },
+      {
+        "day": 1,
+        "place": "pokoj_irunia",
+        "time": "15:30",
+        "with": [
+          "irunia",
+          "mari"
+        ],
+        "what": "Po południu Irunia i Mari siedzą razem w pokoju Iruni, a ja jestem z nimi.",
+        "steps": [
+          {
+            "event": "mari_horror_movie",
+            "who": [
+              "mari",
+              "irunia"
+            ],
+            "text": "Mari opowiada Iruni o horrorze z kina, w którym ktoś cały czas hałasował"
+          },
+          "rozmawiamy dalej o filmie i o tym, czy Irunia odważyłaby się go obejrzeć"
+        ]
+      }
+    ],
+    "texts": {
+      "mornings": [
+        "kołdra zaplątała mi się w ogon i zsunąłem się z łóżka | rozcieram obity łokieć",
+        "przespałem budzik, bo schowałem uszy pod poduszkę | biegam po pokoju, żeby nadrobić czas",
+        "śniło mi się, że Irunia zjadła wszystkie gofry w parku | chce mi się gofra",
+        "rano wylałem kakao na skarpetkę | zmieniam skarpetki i marudzę"
+      ],
+      "events": [
+        "{name} ma nową spinkę na uszy i czeka, aż ktoś zauważy",
+        "{name} przyniosła ciasteczka w kształcie łapek",
+        "{name} chce nam pokazać nowe rysunki",
+        "{name} ma plan na dzisiejszy wieczór i chce nas namówić"
+      ],
+      "rivalTopics": [
+        "{name} znowu ma krzywo przyciętą grzywkę"
+      ],
+      "homeEvenings": [
+        "wieczór w moim pokoju: rysuję i słucham muzyki",
+        "piekę z mamą szarlotkę"
+      ],
+      "cosyEvenings": [
+        "wieczór u Iruni: koce, kakao i rysowanie flamastrami",
+        "Mari czesze Iruni ogon, a ja rysuję"
+      ],
+      "sleepoverEvenings": [
+        "nocowanka u Iruni: legowisko z poduszek, pizza i film",
+        "pieczemy pierniczki w kształcie łapek"
+      ],
+      "sleepoverNights": [
+        "szepczemy pod kocem, aż uszy same opadają",
+        "Irunia opowiada straszną historię, a potem sama się boi"
+      ],
+      "bedtime": [
+        "{mom} zagląda i mówi, żebym nie siedziała do późna",
+        "myję zęby, a ogon zaczepia mi o kubek na szczoteczki i wszystko ląduje w umywalce"
+      ],
+      "foods": [
+        "gofry z bitą śmietaną",
+        "pączki z różą",
+        "ciastka w kształcie łapek",
+        "kakao z piankami"
+      ],
+      "questions": [
+        "co ci się dzisiaj śniło",
+        "który flamaster pachnie najlepiej",
+        "jakie zwierzę chciałbyś mieć w domu"
+      ],
+      "jokes": [
+        "Irunia mówi, że ma trzy humory naraz, więc zawsze któryś jest dobry.",
+        "Kroka twierdzi, że nie jest leniwa, tylko oszczędza energię jak prawdziwy krokodyl."
+      ],
+      "topics": [
+        "wet|{name} wdepnęła w kałużę i ma przemoczone skity",
+        "smell|z czyjejś torby czuć zapach starych, wilgotnych skarpet i nikt się nie przyznaje",
+        "broken|{name} zauważa, że pękł jej ulubiony naszyjnik i koraliki toczą się po podłodze",
+        "hurt|{name} przytrzasnęła sobie ogon drzwiami",
+        "mishap|{name} zaplątała ogon w sznurek od lampek i nie może się wyplątać",
+        "food|{name} widzi w witrynie ogromnego pączka i oczy jej się szklą",
+        "lost|{name} zgubiła ulubioną spinkę na uszy",
+        "sad|{name} jest dziś cicha i ma opuszczone uszy",
+        "good|{name} dostała paczkę z rzeczą, na którą długo zbierała",
+        "animal|pod blokiem siedzi zabłąkany kotek bez cech człowieka i miauczy",
+        "weather|nagle zaczyna lać, a nikt nie ma parasola, a ogony nasiąkają jak gąbki",
+        "mystery|{name} znajduje w kieszeni liścik z narysowaną łapką i bez podpisu",
+        "mishap|{name} ma czkawkę i przy każdym czknięciu podskakują jej uszy",
+        "nervous|{name} ma jutro pierwszą rozmowę o pracę w cukierni „Ogonek” i trzęsie jej się ogon",
+        "broken|{name} urwał się ulubiony brelok z ogonkiem",
+        "wet|{name} oblała się kakao i ma plamę na bluzie",
+        "animal|w rogu mojego pokoju siedzi ogromny pająk|alone",
+        "food|w lodówce czeka ostatni kawałek szarlotki i walczę ze sobą|alone",
+        "lost|nie mogę nigdzie znaleźć ładowarki, a telefon ma 2%|alone",
+        "found|{name} znajduje pod łóżkiem pudełko z naszymi starymi rysunkami"
+      ]
+    },
+    "names": {
+      "heroine": [
+        "Tymek",
+        "Olek",
+        "Kacper",
+        "Filip",
+        "Szymon"
+      ]
+    },
+    "abilities": {
+      "STR": "Krzepa",
+      "DEX": "Zwinność",
+      "CON": "Wytrzymałość",
+      "INT": "Bystrość",
+      "WIS": "Czuja",
+      "CHA": "Urok"
+    },
+    "premades": [
+      {
+        "id": "kroka_paczek",
+        "place": "cukiernia",
+        "with": [
+          "kroka"
+        ],
+        "minDay": 2,
+        "text": "Kroka w cukierni zjada mój pączek i udaje, że nic się nie stało",
+        "lines": [
+          "Kroka siedzi przy stoliku w kratkę z ustami pełnymi lukru.",
+          "Ja: Kroka. To był mój pączek.",
+          "Kroka: Był. Czas przeszły.",
+          "Kroka kłapnęła zębami, jakby zamykała temat.",
+          "Kroka: Krokodyle nie dzielą się zdobyczą. To biologia, nie złośliwość."
+        ],
+        "choices": [
+          {
+            "text": "Dobra, to stawiasz następny.",
+            "bond": {
+              "kroka": 2
+            },
+            "lines": [
+              "Kroka: Umowa. Ale ja wybieram."
+            ]
+          },
+          {
+            "text": "Jacie gacie, ty nie masz wstydu.",
+            "bond": {
+              "kroka": 3
+            },
+            "lines": [
+              "Kroka: Wstyd zjadłam razem z pączkiem."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mari_czesze_irunie",
+        "place": "pokoj_irunia",
+        "with": [
+          "irunia",
+          "mari"
+        ],
+        "minDay": 2,
+        "text": "Mari czesze Irunię, a Irunia pożycza mi swój truskawkowy flamaster",
+        "lines": [
+          "Mari siedzi na legowisku i czesze Iruni włosy, a Irunia wygląda przy niej jak szczeniak na kolanach.",
+          "Irunia: Nie patrz tak. To nic nie znaczy.",
+          "Mari: Znaczy, że jej zimno w uszy, a ja jestem duża i ciepła.",
+          "Irunia po cichu podsunęła mi jeden flamaster, ten truskawkowy.",
+          "Irunia: Pożyczam. Nie daję. Oddasz w całości."
+        ],
+        "after": {
+          "irunia": "ufa mi na tyle, że pożyczyła mi swój truskawkowy flamaster"
+        },
+        "choices": [
+          {
+            "text": "Oddam z odsetkami.",
+            "bond": {
+              "irunia": 3
+            },
+            "lines": [
+              "Irunia: Z jakimi odsetkami?",
+              "Mari: Z jednym rysunkiem pieska, Iruniu. Przecież wiesz."
+            ]
+          },
+          {
+            "text": "Obiecuję, że nic nie podkradnę.",
+            "bond": {
+              "irunia": 2
+            },
+            "lines": [
+              "Irunia: Zobaczymy. Moje uszy słyszą wszystko. Wszystkie sześć."
+            ]
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "event": "irunia_weirdo",
+        "with": [
+          "irunia"
+        ],
+        "who": [
+          "irunia"
+        ],
+        "minDay": 2
+      }
+    ]
+  },
+  "hero": {
+    "sex": "m",
+    "about": "chłopak-lis z rudymi lisimi uszami i ogonem; mieszkam z mamą w bloku na osiedlu Pod Klonami",
+    "traits": [
+      "czasem martwię się sam nie wiem czym",
+      "mam słabość do ładnych, pachnących flamastrów"
+    ],
+    "sprite": "sprites/ja.png",
+    "hobbies": [
+      {
+        "name": "rysowanie",
+        "habit": "ma zawsze tusz na palcach"
+      },
+      {
+        "name": "zbieranie kasztanów",
+        "habit": "nosi kasztany w kieszeni"
+      }
+    ],
+    "foods": [
+      "gofry",
+      "pączki z różą",
+      "kakao z piankami"
+    ],
+    "hair": [
+      "rude, potargane włosy, spod których wystają lisie uszy"
+    ],
+    "style": [
+      "za duża bluza z kapturem z dziurą na uszy"
+    ]
+  },
+  "characters": [
+    {
+      "id": "irunia",
+      "replaces": "ola",
+      "name": "Irunia",
+      "age": 21,
+      "role": "moja najlepsza przyjaciółka, mieszka trzy domy dalej",
+      "look": "drobna, niska dziewczyna-cerber: długie czarne włosy, trzy pary psich uszu, bursztynowe oczy, kolczasta obróżka, puszysty czarny ogon",
+      "sprite": "sprites/irunia.png",
+      "traits": [
+        "dumna, uważa się za prawdziwą damę",
+        "czujna jak pies stróżujący",
+        "pod spodem ciepła i przytulaśna"
+      ],
+      "speech": "miły, dźwięczny głos, z którego jest dumna; obrażona mówi szybko i teatralnie; „ohayo!” na powitanie; zaskoczona: „jacie gacie!”",
+      "loves": [
+        "zapachowe flamastry (pilnuje ich jak skarbu, trzyma je w piórniku)",
+        "rysowanie piesków",
+        "wszystko po trzy: trzy miski, trzy poduszki, trzy przekąski"
+      ],
+      "about": "Irunia udaje twardą damę, ale przy Mari czuje się bezpiecznie.",
+      "always": [
+        "pilnuje swoich zapachowych flamastrów i od razu wie, gdy któregoś brakuje",
+        "macha ogonem, gdy się cieszy, i nie umie tego ukryć",
+        "gdy widzi, że się martwię, proponuje, że potrzyma mnie za rękę"
+      ],
+      "close": [
+        "opiera mi głowę na ramieniu",
+        "daje mi do potrzymania swój ulubiony flamaster"
+      ],
+      "closeAt": 40,
+      "clothing": [
+        {
+          "name": "czarna sukienka z białym kołnierzykiem i kokardą, kolczasta obróżka",
+          "when": "any"
+        },
+        {
+          "name": "gruby sweter z golfem, spod którego wystaje obróżka",
+          "when": "cold"
+        }
+      ],
+      "relationships": [
+        {
+          "with": "hero",
+          "kind": "najlepsi przyjaciele, ciągle się przekomarzają",
+          "bond": 45
+        },
+        {
+          "with": "mari",
+          "kind": "najbliższa przyjaciółka; przy Mari czuje się bezpiecznie"
+        },
+        {
+          "with": "kroka",
+          "kind": "koleżanki, Kroka wchodzi do niej bez pukania"
+        }
+      ],
+      "home": "w swoim domu z rodzicami, trzy domy ode mnie"
+    },
+    {
+      "id": "mari",
+      "replaces": "zuzia",
+      "name": "Mari",
+      "age": 22,
+      "role": "przyjaciółka Iruni, opiekuje się nią",
+      "look": "bardzo wysoka dziewczyna-ćma, o połowę wyższa od Iruni, szerokie ramiona: kremowy futrzany kołnierz, pierzaste czułki, beżowe skrzydła ćmy, jasne włosy, ciepłe brązowe oczy",
+      "sprite": "sprites/mari.png",
+      "traits": [
+        "silna i niezależna emocjonalnie",
+        "spokojna i opiekuńcza",
+        "ma miły, ciepły głos"
+      ],
+      "speech": "spokojnie, ciepło i trochę z przymrużeniem oka; mówi wprost, ale łagodnie",
+      "loves": [
+        "ciepłe światło lampek",
+        "opiekowanie się Irunią",
+        "herbata z miodem"
+      ],
+      "about": "Mari wie, co sprawia Iruni przykrość, i zawsze potrafi ją uspokoić.",
+      "always": [
+        "schyla się w drzwiach, bo jest bardzo wysoka",
+        "uspokaja Irunię, gdy ta się nakręca"
+      ],
+      "clothing": [
+        {
+          "name": "długi beżowy sweter i spodnie w kant, kremowy kołnierz z futerka",
+          "when": "any"
+        }
+      ],
+      "relationships": [
+        {
+          "with": "hero",
+          "kind": "zna mnie przez Irunię, lubi mnie",
+          "bond": 15
+        },
+        {
+          "with": "irunia",
+          "kind": "najbliższa przyjaciółka, opiekuje się nią"
+        }
+      ],
+      "home": "sama, w swoim mieszkaniu w miasteczku (nie mieszka z Irunią)"
+    },
+    {
+      "id": "kroka",
+      "replaces": "natalia",
+      "name": "Kroka",
+      "age": 22,
+      "role": "koleżanka Iruni i moja, wpada bez zapowiedzi",
+      "look": "dziewczyna-krokodyl: krótkie zielone włosy, żółte oczy z pionowymi źrenicami, uśmiech pełen ostrych ząbków, długi zielony łuskowaty ogon",
+      "sprite": "sprites/kroka.png",
+      "traits": [
+        "leniwa jak krokodyl na słońcu",
+        "mówi mało, ale celnie",
+        "ma ogromny apetyt"
+      ],
+      "speech": "spokojna, sucha i ironiczna; mówi krótko; gdy coś ją zaskoczy: „no to klops”",
+      "loves": [
+        "ciepłe kaloryfery i słońce",
+        "jedzenie, zwłaszcza pączki",
+        "drzemki w nieoczekiwanych miejscach"
+      ],
+      "about": "Kroka udaje, że nic jej nie obchodzi, ale zawsze przychodzi, kiedy ktoś jej potrzebuje.",
+      "always": [
+        "kładzie się przy najcieplejszym miejscu w pokoju",
+        "kłapie zębami, gdy się śmieje"
+      ],
+      "clothing": [
+        {
+          "name": "zielona bluza z kapturem w łuski i szorty",
+          "when": "any"
+        }
+      ],
+      "relationships": [
+        {
+          "with": "hero",
+          "kind": "luzacka koleżanka",
+          "bond": 25
+        },
+        {
+          "with": "irunia",
+          "kind": "wchodzi do jej pokoju bez pukania i podjada jej przekąski"
+        }
+      ],
+      "home": "w bloku po drugiej stronie osiedla"
+    },
+    {
+      "id": "miyo",
+      "replaces": "kasia",
+      "name": "Miyo",
+      "age": 21,
+      "role": "plotkara z osiedla",
+      "look": "dziewczyna-kotka: rude kocie uszy, zielone oczy, krótki bob, długi pręgowany ogon",
+      "sprite": "sprites/miyo.png",
+      "traits": [
+        "ciekawska",
+        "zna wszystkie plotki z osiedla"
+      ],
+      "speech": "szybko i dużo, mruczy, gdy jest zadowolona",
+      "clothing": [
+        {
+          "name": "bluzka w paski i jeansowe ogrodniczki",
+          "when": "any"
+        }
+      ],
+      "home": "u babci, przy cukierni"
+    },
+    {
+      "id": "bruno",
+      "replaces": "kuba",
+      "sex": "m",
+      "name": "Bruno",
+      "age": 23,
+      "role": "chłopak-niedźwiedź z sąsiedztwa, rzadko się pojawia",
+      "look": "duży chłopak-niedźwiedź: okrągłe brązowe uszy, rozczochrane brązowe włosy, łagodny uśmiech",
+      "sprite": "sprites/bruno.png",
+      "traits": [
+        "łagodny olbrzym"
+      ],
+      "clothing": [
+        {
+          "name": "flanelowa koszula",
+          "when": "any"
+        }
+      ]
+    },
+    {
+      "id": "sroka",
+      "replaces": "wiktoria",
+      "name": "Sonia",
+      "age": 22,
+      "role": "dziewczyna-sroka, zadziera nosa",
+      "look": "dziewczyna-sroka: czarno-białe włosy, pióra zamiast uszu, mnóstwo błyszczącej biżuterii",
+      "sprite": "sprites/sonia.png",
+      "traits": [
+        "zarozumiała",
+        "kocha wszystko, co błyszczy"
+      ]
+    },
+    {
+      "id": "hiena",
+      "replaces": "klaudia",
+      "name": "Hela",
+      "age": 22,
+      "role": "dziewczyna-hiena, przyjaciółka Soni",
+      "look": "dziewczyna-hiena: nakrapiane uszy, potargane włosy, głośny śmiech",
+      "sprite": "sprites/hela.png",
+      "traits": [
+        "śmieje się ze wszystkiego, nawet nie w porę"
+      ]
+    },
+    {
+      "id": "mama",
+      "replaces": "mama",
+      "name": "Mama",
+      "age": 45,
+      "role": "moja mama",
+      "look": "lisica jak ja: rude uszy z siwymi końcówkami, puszysty ogon, fartuch w kwiatki",
+      "sprite": "sprites/mama.png",
+      "traits": [
+        "troskliwa",
+        "zawsze coś gotuje"
+      ],
+      "home": "ze mną, w naszym mieszkaniu w bloku"
+    }
+  ],
+  "pronounce": {
+    "Irunia": "Irunia",
+    "Miyo": "Mijo",
+    "ohayo": "ohajo",
+    "oyasumi": "ojasumi",
+    "kawaii": "kałaji"
+  }
+}
